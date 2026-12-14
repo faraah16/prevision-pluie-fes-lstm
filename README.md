@@ -55,7 +55,7 @@ La normalisation est calculée sur l'entraînement uniquement.
 
 ```bash
 pip install requests pandas numpy scikit-learn torch matplotlib
-jupyter notebook rain_forecast.ipynb
+jupyter notebook prévision de pluie à J+1 pour Fès (LSTM, PyTorch).ipynb
 ```
 
 Le notebook télécharge les données directement depuis Open-Meteo (aucune clé requise).
