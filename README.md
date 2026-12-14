@@ -23,9 +23,9 @@ Prédire s'il pleuvra demain (≥ 1 mm) à Fès à partir des 7 derniers jours d
 
 POD : proportion de jours de pluie détectés. FAR : proportion de fausses alarmes parmi les alertes. CSI : score global qui pénalise à la fois les pluies ratées et les fausses alarmes.
 
-![ROC](figures/roc.png)
-![CSI](figures/csi.png)
-![Pluie par mois](figures/pluie_par_mois.png)
+![ROC](roc.png)
+![CSI](csi.png)
+![Pluie par mois](pluie_par_mois.png)
 
 ## Lecture des résultats
 
